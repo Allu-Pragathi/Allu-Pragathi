@@ -40,11 +40,11 @@ Built an IPL analysis workflow using match and ball-by-ball data. It includes My
 
 **Tools:** MySQL · SQL · Power BI
 
-### 📊 [Crime Ratio Analysis](https://github.com/Allu-Pragathi/Analyzing-the-Crime-Ratio)
+### 📊 [My First Data Analysis Project: Crime Data](https://github.com/Allu-Pragathi/Analyzing-the-Crime-Ratio)
 
-An exploratory analysis project using Python to investigate crime data and communicate patterns through data analysis.
+A beginner Python EDA project using a single CSV of recorded crimes against women in India (2001–2021). I practiced inspecting data, summarizing counts by year and state, and creating exploratory charts. It was my first step into data analysis; the results are descriptive counts, not population-adjusted rates or causal findings.
 
-**Tools:** Python · Data analysis
+**Tools:** Python · pandas · NumPy · Matplotlib · Seaborn · Plotly
 
 ## Skills
 
