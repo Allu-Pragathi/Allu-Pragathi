@@ -1,51 +1,77 @@
-**Hi there 👋, I'm  Allu Pragathi!**
+<h1 align="center">Hi, I'm Allu Pragathi 👋</h1>
 
-🎓 I'm a Computer Science undergraduate at Lovely Professional University with a strong passion for building impactful applications and analyzing data.
+<p align="center">
+  <strong>Aspiring Data Analyst | Seeking Data Analyst Intern and Junior Analyst opportunities</strong><br>
+  I turn raw data into clear, useful insights with SQL, Python, and Power BI.
+</p>
 
-**🔭 Current Projects:**
+<p align="center">
+  <a href="https://www.linkedin.com/in/allu-pragathi-0a3362259/">LinkedIn</a> ·
+  <a href="mailto:allupragathi@gmail.com">Email</a> ·
+  <a href="https://github.com/Allu-Pragathi">GitHub</a>
+</p>
 
-Food Waste Reduction Platform (ReactJS, NodeJS, MongoDB, Python)
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL-MySQL%20%7C%20SQLite-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL, MySQL and SQLite">
+  <img src="https://img.shields.io/badge/Python-Pandas-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python and pandas">
+  <img src="https://img.shields.io/badge/Power%20BI-Analytics-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
+  <img src="https://img.shields.io/badge/Excel-Analysis-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel">
+</p>
 
-EDA on Crimes Against Women in India (Python, Data Analysis)
+---
 
-Resume Builder Application(Python,Django,HTML,CSS)
+## About me
 
-**🌱 Currently Learning:**
+I’m a Computer Science undergraduate at Lovely Professional University, building my career in data analytics. I enjoy exploring datasets, checking data quality, defining useful metrics, and presenting findings in a way that supports decisions.
 
-Machine Learning, Cloud Computing, and Advanced SQL
+I’m currently seeking a **Data Analyst Internship** or **Junior Data Analyst** role where I can contribute, learn from experienced teams, and grow my skills in analytics.
 
-**💼 Certifications:**
+## Featured projects
 
-AI Python for Beginners (DeepLearning.AI)
+### 🛒 [E-commerce Sales & Delivery Analytics](https://github.com/Allu-Pragathi/ecommerce-sales-delivery-analytics)
 
-Learn SQL with 100 Coding Exercises (Udemy)
+Analyzed Olist marketplace data to understand sales, delivery performance, product categories, reviews, and repeat purchasing. The project includes a Python cleaning workflow, SQL analysis, charts, an Excel workbook, and Power BI import assets.
 
-Computer Networking and Hardware Basics (Coursera)
+**Tools:** Python · pandas · SQL · SQLite · Excel · Power BI
 
-**🚀 Skills:**
+### 🏏 [IPL Smart Analytics Hub](https://github.com/Allu-Pragathi/Ipl-smart-analytics-hub)
 
-Languages: Java, Python, HTML, CSS
+Built an IPL analysis workflow using match and ball-by-ball data. It includes MySQL schema and cleaning scripts, analytical SQL views, advanced queries, and Power BI reports for season, batting, bowling, team, and venue analysis.
 
-Frameworks: Django
+**Tools:** MySQL · SQL · Power BI
 
-Databases: MySQL, PostgreSQL
+### 📊 [Crime Ratio Analysis](https://github.com/Allu-Pragathi/Analyzing-the-Crime-Ratio)
 
-Other: Tableau, Data Structures and Algorithms, Exploratory Data Analysis (EDA)
+An exploratory analysis project using Python to investigate crime data and communicate patterns through data analysis.
 
-**📫 Connect with me:**
+**Tools:** Python · Data analysis
 
-📧 Email: allupragathi@gmail.com
+## Skills
 
-🔗 LinkedIn: https://www.linkedin.com/in/allu-pragathi-0a3362259/
+| Area | Tools and skills |
+|---|---|
+| Querying | SQL, MySQL, SQLite |
+| Analysis | Python, pandas, exploratory data analysis, data cleaning |
+| Reporting | Power BI, Excel, Tableau |
+| Core practices | Metric definitions, data validation, visualization, communicating findings |
 
-🛠️ GitHub: https://github.com/Allu-Pragathi/
+## Learning
 
-**⚡ Fun Fact: I love exploring new technologies and building solutions that create a positive impact!**
+I’m continuing to build my skills in advanced SQL, Power BI modeling, and statistical analysis.
 
-**🌟 Highlights**
+## Certifications
 
-📄 Built a Resume Builder web application using Python and Django with live preview and PDF export.
+- AI Python for Beginners — DeepLearning.AI
+- Learn SQL with 100 Coding Exercises — Udemy
+- Computer Networking and Hardware Basics — Coursera
 
-🎯 Participated in the Hack AI 24-hour Hackathon showcasing real-world problem-solving skills.
+## Education
 
-📊 Developed strong EDA and data visualization skills through real datasets and statistical analysis.
+**Computer Science undergraduate**  
+Lovely Professional University
+
+---
+
+<p align="center">
+  Thanks for visiting my profile. Feel free to explore my projects or connect with me about data analyst internship and junior analyst opportunities.
+</p>
