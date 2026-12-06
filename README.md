@@ -61,6 +61,7 @@ I’m continuing to build my skills in advanced SQL, Power BI modeling, and stat
 
 ## Certifications
 
+- **Google Data Analytics Professional Certificate** — Coursera (June–October 2026)
 - AI Python for Beginners — DeepLearning.AI
 - Learn SQL with 100 Coding Exercises — Udemy
 - Computer Networking and Hardware Basics — Coursera
