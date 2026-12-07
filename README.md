@@ -35,6 +35,12 @@ Analyzed Olist marketplace data to understand sales, delivery performance, produ
 
 **Tools:** Python · pandas · SQL · SQLite · Excel · Power BI
 
+### 🚕 [Customer Reviews & Ratings Analysis](https://github.com/Allu-Pragathi/ride-hailing-customer-analysis)
+
+Compared 1,338 public reviews across Gojek, Grab, and Maxim to examine ratings, sentiment labels, and recurring themes in low-rated reviews. The analysis includes confidence intervals and statistical tests; because reviews are self-selected, the findings describe this sample rather than all app users.
+
+**Tools:** Python · pandas · Statistical analysis
+
 ### 🏏 [IPL Smart Analytics Hub](https://github.com/Allu-Pragathi/Ipl-smart-analytics-hub)
 
 Built an IPL analysis workflow using match and ball-by-ball data. It includes MySQL schema and cleaning scripts, analytical SQL views, advanced queries, and Power BI reports for season, batting, bowling, team, and venue analysis.
