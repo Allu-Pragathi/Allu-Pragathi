@@ -6,7 +6,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/allu-pragathi-0a3362259/">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/allu-pragathi-0a3362259/">LinkedIn Profile</a> ·
+  <a href="https://allu-pragathi.github.io/">Portfolio</a> ·
   <a href="mailto:allupragathi@gmail.com">Email</a> ·
   <a href="https://github.com/Allu-Pragathi">GitHub</a>
 </p>
